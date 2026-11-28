@@ -72,11 +72,27 @@ summary{min-height:44px;display:flex;align-items:center;color:var(--soft)}
 .annbox input[type=number]{width:72px}
 .annitem{display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:44px;border-bottom:1px solid var(--line)}
 button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #6b8fd6;outline-offset:2px}
+.heart{font-size:11px}
+html,body{font-size:13px}
+h1{font-size:20px}
+.nav button{font-size:15px}
+.nav b{font-size:17px}
+.dow{font-size:11px}
+.cell{font-size:13px}
+.legend{font-size:11px}
+.page h2{font-size:17px}
+.moods button{font-size:14px}
+label.sec{font-size:12px}
+textarea{font-size:14px;line-height:21px;min-height:150px;background:repeating-linear-gradient(transparent 0 20px,var(--line) 20px 21px) local}
+.todo input[type=text]{font-size:14px}
+.note{font-size:11px}
+.pbtn,.annbox button{font-size:13px}
+.annbox input,.annbox select{font-size:13px}
 </style>
 </head>
 <body>
 <main class="book">
-  <h1>2027 종이 다이어리</h1>
+  <h1>2027</h1>
   <div class="nav">
     <button id="prev" aria-label="이전 달">◀</button><b id="title"></b><button id="next" aria-label="다음 달">▶</button>
   </div>
@@ -88,7 +104,7 @@ button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px soli
     <div class="moods" id="moods">
       <button data-m="good">좋은 날</button><button data-m="normal">보통 날</button><button data-m="bad">별로인 날</button>
     </div>
-    <label class="sec" for="text">오늘의 일기</label>
+    <label class="sec" for="text"><span class="heart">💗</span> 오늘의 일기</label>
     <textarea id="text" placeholder="오늘 있었던 일을 적어보세요."></textarea>
     <div id="photos"></div>
     <button class="pbtn" id="addPhoto" type="button">📷 사진 붙이기 (최대 3장)</button>
